@@ -1,0 +1,175 @@
+/* --- Color Palette --- */
+:root {
+    --color-primary: #1f2c3d; /* Deep Navy Blue (Headers, Buttons) */
+    --color-accent: #00bcd4; /* Bright Teal (Highlights) */
+    --color-text: #333333;
+    --color-background: #f4f7f6;
+    --color-success: #28a745;
+    --color-light: #ffffff;
+}
+
+/* --- Base & Typography --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+body {
+    font-family: 'Poppins', sans-serif; 
+    line-height: 1.6;
+    background-color: var(--color-background); 
+    color: var(--color-text); 
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background: var(--color-primary); 
+    color: var(--color-light);
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+main {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.payment-container {
+    background-color: var(--color-light);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15); 
+    width: 100%;
+    max-width: 500px;
+}
+
+.payment-container h2 {
+    color: var(--color-primary);
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2em;
+}
+
+.payment-container h3 {
+    color: var(--color-accent);
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* --- Form & Input Styling --- */
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--color-text);
+}
+
+input[type="text"], input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1em;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input[type="text"]:focus, input[type="number"]:focus {
+    border-color: var(--color-accent);
+    box-shadow: 0 0 0 3px rgba(0, 188, 212, 0.2);
+    outline: none;
+}
+
+/* --- Button Styling --- */
+.btn {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-check {
+    background-color: var(--color-primary);
+    color: var(--color-light);
+    margin-top: 15px;
+}
+
+.btn-check:hover {
+    background-color: #111b27; 
+    transform: translateY(-2px);
+}
+
+.btn-pay {
+    background-color: var(--color-accent);
+    color: var(--color-primary);
+    margin-top: 15px;
+}
+
+.btn-pay:hover {
+    background-color: #009aa9; 
+    transform: translateY(-2px);
+}
+
+/* --- Output and Separator --- */
+hr {
+    border: 0;
+    height: 1px;
+    background-color: #e0e0e0;
+    margin: 30px 0;
+}
+
+.output-message {
+    padding: 15px;
+    background-color: var(--color-secondary);
+    border-radius: 8px;
+    margin-top: 20px;
+    color: #555;
+    text-align: center;
+    font-style: italic;
+}
+
+/* Example styling for success/error messages (to be added via JavaScript) */
+.success {
+    background-color: #d4edda;
+    color: var(--color-success);
+    border: 1px solid #c3e6cb;
+    font-style: normal;
+}
+
+/* --- Footer --- */
+footer {
+    background: var(--color-primary);
+    color: rgba(255, 255, 255, 0.7);
+    text-align: center;
+    padding: 15px 0;
+    font-size: 0.9em;
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 600px) {
+    .payment-container {
+        padding: 25px;
+        margin: 10px;
+    }
+    .payment-container h2 {
+        font-size: 1.5em;
+    }
+    .btn {
+        padding: 12px;
+    }
+}
